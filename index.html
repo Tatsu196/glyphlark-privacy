@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glyphlark プライバシーポリシー / Privacy Policy</title>
+<style>
+:root { color-scheme: light dark; --line: #8884; --soft: #8881; }
+body { max-width: 44rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; line-height: 1.8;
+  font-family: "Segoe UI", "Yu Gothic UI", "Hiragino Sans", sans-serif; overflow-wrap: anywhere; }
+h1 { font-size: 1.6rem; line-height: 1.4; margin: 0 0 .5rem; }
+h2 { font-size: 1.15rem; margin: 2.2rem 0 .5rem; }
+article + article { margin-top: 4rem; padding-top: 3rem; border-top: 1px solid var(--line); }
+.summary { background: var(--soft); border-radius: 8px; padding: .8rem 1.2rem; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .94rem; }
+th, td { text-align: left; vertical-align: top; padding: .5rem .7rem; border-bottom: 1px solid var(--line); }
+code { font-family: Consolas, monospace; font-size: .92em; }
+mark { padding: 0 .3em; }
+</style>
+</head>
+<body>
+<nav><a href="#ja">日本語</a> ｜ <a href="#en">English</a></nav>
+
+<article id="ja">
+<h1>Glyphlark プライバシーポリシー</h1>
+<p>施行日：2026年12月26日<br>提供者：Sinsaku</p>
+
+<div class="summary">
+<p>Glyphlark は、PDF を表示して読み上げる Windows 用のアプリです。PDF の処理と音声の作成は、お使いの PC の中で行います。
+提供者が、PDF の内容、メモ、使い方の記録をアプリから受け取ることはありません。広告、利用状況の分析、アカウント登録もありません。</p>
+<p>AI による翻訳と解説は、最初は使わない設定です。利用者が Claude を選んで頼んだときだけ、選んだ文章を Anthropic に送ります。詳しくは「4. AI による翻訳と解説」をご覧ください。</p>
+<p>また、画面の表示に使っている Microsoft の部品（WebView2）は、診断データなどを Microsoft に送ることがあります。詳しくは「5. Microsoft に送られる情報」をご覧ください。</p>
+</div>
+
+<h2>1. アプリが扱う情報と使い道</h2>
+<p>次の情報は、アプリの機能のためだけに使い、PC の中に保存します。</p>
+<div class="scroll"><table>
+<tr><th>情報</th><th>使い道</th></tr>
+<tr><td>開いた PDF の内容</td><td>表示、読み上げ、検索、図の拡大と保存。元の PDF ファイルは書き換えず、ファイル全体の控えも作りません</td></tr>
+<tr><td>読んでいた位置と、その文の冒頭（最大80文字）</td><td>続きから読むため。新しいものから最大300件の PDF について残します</td></tr>
+<tr><td>しおり（PDF の名前、文の一部、メモ）</td><td>しおりの一覧と移動</td></tr>
+<tr><td>PDF 全体のメモ（PDF の名前、メモ）</td><td>メモの表示と編集</td></tr>
+<tr><td>ハイライト（PDF の名前、選んだ文章、位置、色、コメント）</td><td>ハイライトとコメントの表示、PDF への書き込み</td></tr>
+<tr><td>読み方の辞書</td><td>登録した読み方での読み上げ</td></tr>
+<tr><td>追加した音声ソフトの設定（名前、アドレス、プログラムの場所、引数、声の一覧）</td><td>そのソフトでの読み上げ</td></tr>
+<tr><td>AI の設定（使う AI、アドレス、モデル、送信への同意）と、Claude の API キー</td><td>翻訳と解説。API キーは Windows の資格情報マネージャーに保存します。頼んだ文章と答えは保存しません</td></tr>
+<tr><td>声、速度、音量、配色、表示の言語などの設定</td><td>次に開いたときに同じ設定で使うため</td></tr>
+<tr><td>表示用の一時データ（ページの画像や文章を含むことがあります）</td><td>表示を速くするため。WebView2 が管理します</td></tr>
+<tr><td>作成中の MP3</td><td>音声の書き出し。アプリを閉じるときに消します。途中で異常終了したときは残り、作成から24時間を過ぎたあとの次の書き出しで消します</td></tr>
+<tr><td>動作の記録（エラーの内容など）</td><td>不具合の確認。起動するたびに新しく作り直し、自動で送ることはありません</td></tr>
+</table></div>
+<p>PDF に氏名や健康に関することなどが含まれていれば、上の保存データにもその一部が含まれることがあります。アプリがそうした情報を探し出したり、別の目的に使ったりすることはありません。</p>
+
+<p>パスワード付きの PDF のパスワードは、その PDF を開いている間だけメモリに置き、保存しません。</p>
+
+<h2>2. 保存場所と安全管理</h2>
+<ul>
+<li>Microsoft Store 版：<code>%LOCALAPPDATA%\Packages\（Glyphlark のパッケージ名）\LocalState</code></li>
+<li>Store を使わない版：<code>%LOCALAPPDATA%\PdfReadAloud</code></li>
+</ul>
+<p>保存先は、お使いの Windows ユーザーのフォルダーです。アプリ独自の暗号化はしていません。PC を共有しているときは、Windows のアカウントを分け、必要に応じて Windows のドライブの暗号化をお使いください。</p>
+<p>自分で保存した PDF、画像、MP3 は、選んだ場所に残ります。ハイライトを書き込んだ PDF には、コメントも入ります。図を PDF 形式で保存すると、見えない部分にも元のページの内容が残ります。人に渡す前にご確認ください。</p>
+
+<h2>3. Windows の声、VOICEVOX、追加した音声ソフトとの連携</h2>
+<p>日本語の読み上げに Windows の声を選ぶと、アプリは読み上げる文章を、お使いの PC の Windows の音声合成機能に渡します。</p>
+<p>利用者が別に入れた VOICEVOX も使えます。アプリは、読み上げる文章を同じ PC の中で動く VOICEVOX に渡し、音声を受け取ります。この受け渡しはインターネットを通りません。VOICEVOX 自体での情報の扱いは、VOICEVOX の規約などをご確認ください。英語の音声は、別のソフトを選ばなければ、アプリの中で作ります。</p>
+<p>利用者は、ほかの音声ソフトを自分で追加できます。追加したソフトの声を選ぶか試聴すると、アプリは読み上げる文章をそのソフトに渡します。音声ソフトとして接続できるのは、同じ PC の中のアドレスだけです。文章は、渡すあいだだけ一時ファイルに書くことがあり、読み終えると消します。追加したソフトが、受け取った文章を保存したり外部に送ったりするかどうかは、そのソフトによります。信頼できるものだけを追加してください。</p>
+
+<h2>4. AI による翻訳と解説</h2>
+<p>利用者が「AI の設定」で使う AI を選ぶと、選んだ文章の翻訳や解説を頼めます。頼まないかぎり、文章を AI に渡すことはありません。</p>
+<ul>
+<li><strong>Claude を選んだとき</strong>：利用者が選んだ文章と、翻訳や解説の依頼文を、利用者自身の API キーを使って、Anthropic にインターネットで直接送ります。提供者は受け取りません。PDF のほかの部分、ファイル名、メモは送りません。キーやモデルを確かめるときは、API キーだけを送ります。送った文章は Anthropic で一定の期間保存されることがあります。扱いは、利用者と Anthropic の契約と、<a href="https://www.anthropic.com/legal/privacy">Anthropic のプライバシーポリシー</a>によります。</li>
+<li><strong>この PC の AI を選んだとき</strong>：文章を、同じ PC の中で動く AI ソフトに渡します。そのソフトが文章を保存したり外部に送ったりするかどうかは、そのソフトによります。</li>
+</ul>
+
+<h2>5. Microsoft に送られる情報</h2>
+<p>このアプリは、画面の表示に Microsoft Edge WebView2 を使っています。WebView2 は Microsoft の製品で、次の情報を Microsoft に送ることがあります。提供者がこれらを WebView2 から直接受け取ることはありません。</p>
+<ul>
+<li><strong>診断データ</strong>：WebView2 の動作や性能などの情報です。「必須」のものと「オプション」のものがあります。</li>
+<li><strong>異常終了の情報</strong>：WebView2 が異常終了したときの記録です。そのときメモリにあった内容の一部を含む可能性があります。</li>
+<li><strong>Microsoft Defender SmartScreen</strong>：このソフトウェアには、危険なサイトやファイルから守る Microsoft Defender SmartScreen が含まれています。SmartScreen は利用者の情報を Microsoft に送ることがあります。</li>
+</ul>
+<p>このほか、WebView2 が自身の更新などのために Microsoft と通信することがあります。送られた情報の扱いは、<a href="https://privacy.microsoft.com/ja-jp/privacystatement">Microsoft のプライバシーに関する声明</a>と、<a href="https://learn.microsoft.com/ja-jp/legal/microsoft-edge/privacy">Microsoft Edge のプライバシーに関する説明</a>（SmartScreen の項目を含みます）をご覧ください。</p>
+<p>Microsoft Store から入れた場合は、Store の利用についても Microsoft が情報を扱います。提供者は、入手数や異常終了の状況などの情報を Microsoft から受け取ることがあり、アプリの改善のために使います。</p>
+<p>試用期間と購入は Microsoft Store が管理します。アプリは、試用中か購入済みか、試用の期限、価格を Microsoft Store に問い合わせます。支払いは Microsoft Store の画面で行い、アプリも提供者も、カード番号などの支払いの情報を受け取りません。</p>
+
+<h2>6. 第三者への提供</h2>
+<p>提供者は、アプリの利用者の情報を販売しません。また、アプリを通じて情報を集めていないため、アプリから得た情報を第三者に渡すこともありません。情報を受け取る可能性があるのは、上に書いた Microsoft、利用者が選んだ場合の Anthropic、同じ PC の中の VOICEVOX、利用者が追加した音声ソフトや AI ソフトです。</p>
+
+<h2>7. 情報の確認、削除、設定</h2>
+<ul>
+<li><strong>見る・消す</strong>：しおり、ハイライト、コメント、メモ、辞書、追加した音声ソフトは、アプリの画面で見たり消したりできます。</li>
+<li><strong>すべて消す</strong>：アプリを閉じて、「2. 保存場所と安全管理」のフォルダーを削除してください。しおりや設定も消え、元に戻せなくなります。Claude の API キーは別の場所にあるので、先に「AI の設定」の「キーを消す」で消してください。</li>
+<li><strong>AI を使わない</strong>：「AI の設定」で「使わない」を選ぶと、文章を AI に渡しません。</li>
+<li><strong>アンインストール</strong>：API キーは、先に「キーを消す」で消してください。Store 版では、アンインストールすると保存データも Windows が削除します。Store を使わない版では残るので、フォルダーを手で削除してください。</li>
+<li><strong>Microsoft への診断データ</strong>：「オプション」の診断データは、Windows の「設定」→「プライバシーとセキュリティ」→「診断とフィードバック」で止められます。「必須」の診断データは、この設定では止められません。</li>
+<li><strong>音声ソフトを使わない</strong>：アプリの「読み上げ」をオフにすると、PDF を開いても文章を Windows の声、VOICEVOX、追加した音声ソフトに渡しません。ただし、MP3 の書き出しの途中でオフにしたときは、書き出しが終わるまで渡します。</li>
+</ul>
+<p>保存データは PC の中だけにあり、提供者は見ることも、代わりに消すこともできません。</p>
+
+<h2>8. お問い合わせで受け取る情報</h2>
+<p>お問い合わせをいただいたときは、連絡先と内容を、回答と不具合の確認のためだけに使います。法令で必要な場合を除き、第三者には渡しません。削除を希望されるときは、下の連絡先までお知らせください。</p>
+
+<p>AI の答えの「報告」は、内容をコピーしてメールソフトを開くだけで、自動では送りません。メールには、理由、AI の答え、AI の名前が入ります。AI に渡した元の文章は、利用者が選んだときだけ入ります。</p>
+
+<h2>9. 子どもの利用</h2>
+<p>このアプリは子どもに向けて作ったものではありません。提供者が、アプリを通じて子どもの個人情報を集めることもありません。</p>
+
+<h2>10. このポリシーの変更</h2>
+<p>アプリの機能や法令が変わったときは、このページを更新し、施行日を改めます。情報の扱いが大きく変わるときは、アプリの更新の説明でもお知らせします。</p>
+
+<h2>11. 連絡先</h2>
+<p>Sinsaku<br><a href="mailto:sinsaku66571124@outlook.jp">sinsaku66571124@outlook.jp</a></p>
+</article>
+
+<article id="en" lang="en">
+<h1>Glyphlark Privacy Policy</h1>
+<p>Effective date: December 26, 2026<br>Publisher: Sinsaku</p>
+
+<div class="summary">
+<p>Glyphlark is a Windows app that displays PDFs and reads them aloud. It processes PDFs and creates speech on your PC.
+The publisher does not receive your PDFs, your notes, or any record of how you use the app from the app. There are no ads, no usage analytics and no accounts.</p>
+<p>Translation and explanation by an AI are off at first. Only if you choose Claude and ask for them is the text you picked sent to Anthropic. See “4. Translation and explanation by an AI”.</p>
+<p>In addition, the Microsoft component that draws the app's window (WebView2) may send diagnostic and other data to Microsoft. See “5. Information sent to Microsoft”.</p>
+</div>
+
+<h2>1. Information the app handles, and why</h2>
+<p>The app uses the following only to provide its features, and keeps it on your PC.</p>
+<div class="scroll"><table>
+<tr><th>Information</th><th>Purpose</th></tr>
+<tr><td>Contents of the PDFs you open</td><td>Display, reading aloud, search, and enlarging and saving figures. Your original PDF files are not changed, and no copy of the whole file is kept</td></tr>
+<tr><td>Your reading position and the start of that sentence (up to 80 characters)</td><td>Continuing where you left off. Kept for up to the 300 most recent PDFs</td></tr>
+<tr><td>Bookmarks (PDF name, part of the sentence, your note)</td><td>Listing bookmarks and returning to them</td></tr>
+<tr><td>Notes on whole PDFs (PDF name, your note)</td><td>Showing and editing the note</td></tr>
+<tr><td>Highlights (PDF name, selected text, position, color, comment)</td><td>Showing highlights and comments, and writing them into a PDF</td></tr>
+<tr><td>Pronunciation dictionary</td><td>Reading words the way you entered them</td></tr>
+<tr><td>Speech software you added (name, address, location of the program, arguments, list of voices)</td><td>Reading aloud with that software</td></tr>
+<tr><td>AI settings (which AI, address, model, your consent to sending) and your Claude API key</td><td>Translation and explanation. The API key is kept in Windows Credential Manager. The text you ask about and the answers are not saved</td></tr>
+<tr><td>Settings such as voice, speed, volume, colors and display language</td><td>Keeping your settings for next time</td></tr>
+<tr><td>Temporary display data (may include page images and text)</td><td>Faster display. Managed by WebView2</td></tr>
+<tr><td>MP3 files being created</td><td>Audio export. Deleted when you close the app. If the app ends unexpectedly they remain, and are deleted by the next export once they are more than 24 hours old</td></tr>
+<tr><td>A log (such as error messages)</td><td>Troubleshooting. Started afresh each time the app opens, and never sent automatically</td></tr>
+</table></div>
+<p>If a PDF contains personal details such as names or health information, parts of them may be included in the saved data above. The app does not look for such information or use it for any other purpose.</p>
+
+<p>The password of a protected PDF is kept in memory only while that PDF is open. It is not saved.</p>
+
+<h2>2. Where it is stored and how it is protected</h2>
+<ul>
+<li>Microsoft Store version: <code>%LOCALAPPDATA%\Packages\(Glyphlark's package name)\LocalState</code></li>
+<li>Version not from the Store: <code>%LOCALAPPDATA%\PdfReadAloud</code></li>
+</ul>
+<p>These folders belong to your Windows user account. The app does not add encryption of its own. If you share your PC, use separate Windows accounts and, if needed, Windows drive encryption.</p>
+<p>PDFs, images and MP3 files that you save stay where you put them. A PDF saved with highlights also contains your comments. A figure saved as a PDF still contains the rest of the original page, out of view. Please check these files before sharing them.</p>
+
+<h2>3. Windows voices, VOICEVOX and speech software you add</h2>
+<p>If you choose a Windows voice for Japanese, the app passes the text to be read to the speech synthesis of Windows on your PC.</p>
+<p>You can also use VOICEVOX, which you install separately. The app passes the text to be read to VOICEVOX running on the same PC and receives audio back. This exchange does not go over the internet. For how VOICEVOX itself handles information, see its own terms. English speech is created inside the app unless you choose other software.</p>
+<p>You can add other speech software yourself. When you choose or try a voice of such software, the app passes the text to be read to it. For speech software, the app connects only to addresses on the same PC. The text may be written to a temporary file while it is handed over, and that file is deleted afterwards. Whether the software you added stores the text or sends it elsewhere depends on that software, so add only software you trust.</p>
+
+<h2>4. Translation and explanation by an AI</h2>
+<p>If you choose an AI in the AI settings, you can ask it to translate or explain text you pick. Text is passed to an AI only when you ask.</p>
+<ul>
+<li><strong>If you choose Claude</strong>: the text you picked and the instructions for translating or explaining it are sent over the internet directly to Anthropic, using your own API key. The publisher does not receive them. The rest of the PDF, its file name and your notes are not sent. When the key or the list of models is checked, only the API key is sent. Anthropic may store the text for a certain period. How it is handled depends on your agreement with Anthropic and the <a href="https://www.anthropic.com/legal/privacy">Anthropic Privacy Policy</a>.</li>
+<li><strong>If you choose an AI on this PC</strong>: the text is passed to the AI software running on the same PC. Whether that software stores the text or sends it elsewhere depends on that software.</li>
+</ul>
+
+<h2>5. Information sent to Microsoft</h2>
+<p>The app uses Microsoft Edge WebView2 to draw its window. WebView2 is a Microsoft product and may send the following to Microsoft. The publisher does not receive this information directly from WebView2.</p>
+<ul>
+<li><strong>Diagnostic data</strong>: information such as how WebView2 works and performs. Some of it is “required” and some is “optional”.</li>
+<li><strong>Crash information</strong>: a record made when WebView2 crashes. It may include part of what was in memory at that moment.</li>
+<li><strong>Microsoft Defender SmartScreen</strong>: this software includes Microsoft Defender SmartScreen, which helps protect against dangerous sites and files. SmartScreen may send your information to Microsoft.</li>
+</ul>
+<p>WebView2 may also contact Microsoft for purposes such as updating itself. For how Microsoft handles this information, see the <a href="https://privacy.microsoft.com/en-us/privacystatement">Microsoft Privacy Statement</a> and the <a href="https://learn.microsoft.com/en-us/legal/microsoft-edge/privacy">Microsoft Edge privacy page</a>, including its SmartScreen section.</p>
+<p>If you get the app from the Microsoft Store, Microsoft also handles information about your use of the Store. The publisher may receive information from Microsoft, such as the number of downloads and crash reports, and uses it to improve the app.</p>
+<p>The Microsoft Store manages the free trial and the purchase. The app asks the Store whether it is on trial or bought, when the trial ends, and the price. You pay in the Microsoft Store's own window; neither the app nor the publisher receives payment details such as card numbers.</p>
+
+<h2>6. Sharing with others</h2>
+<p>The publisher does not sell users' information. Because the publisher does not collect information through the app, it has none from the app to share with others. The only parties that may receive information are those described above: Microsoft, Anthropic if you choose Claude, and VOICEVOX and the speech or AI software you added on the same PC.</p>
+
+<h2>7. Viewing, deleting and controlling your information</h2>
+<ul>
+<li><strong>View or delete items</strong>: you can see and delete bookmarks, highlights, comments, notes, dictionary entries and added speech software in the app.</li>
+<li><strong>Delete everything</strong>: close the app and delete the folder shown in “2. Where it is stored and how it is protected”. This also removes your bookmarks and settings and cannot be undone. Your Claude API key is kept elsewhere: delete it first with “Delete key” in the AI settings.</li>
+<li><strong>Not using an AI</strong>: choose “None” in the AI settings, and no text is passed to an AI.</li>
+<li><strong>Uninstalling</strong>: delete your API key first with “Delete key”. For the Store version, Windows deletes the saved data when you uninstall. For the version not from the Store it remains, so delete the folder yourself.</li>
+<li><strong>Diagnostic data sent to Microsoft</strong>: you can turn off “optional” diagnostic data in Windows under Settings &gt; Privacy &amp; security &gt; Diagnostics &amp; feedback. That setting does not turn off “required” diagnostic data.</li>
+<li><strong>Not using speech software</strong>: when reading aloud is switched off in the app, opening PDFs does not pass text to Windows voices, VOICEVOX or software you added. If you switch it off during an MP3 export, text is still passed until the export ends.</li>
+</ul>
+<p>The saved data exists only on your PC. The publisher cannot see it or delete it for you.</p>
+
+<h2>8. Information you send when contacting us</h2>
+<p>If you contact the publisher, your contact details and message are used only to reply and to look into problems. They are not shared with others unless the law requires it. To have them deleted, write to the address below.</p>
+
+<p>“Report” on an AI answer only copies the text and opens your e-mail program; nothing is sent automatically. The e-mail contains the reason, the answer and the name of the AI. The text given to the AI is included only if you choose so.</p>
+
+<h2>9. Children</h2>
+<p>The app is not designed for children, and the publisher does not collect children's personal information through it.</p>
+
+<h2>10. Changes to this policy</h2>
+<p>When the app's features or the law change, this page and its effective date will be updated. Significant changes in how information is handled will also be mentioned in the app's update notes.</p>
+
+<h2>11. Contact</h2>
+<p>Sinsaku<br><a href="mailto:sinsaku66571124@outlook.jp">sinsaku66571124@outlook.jp</a></p>
+</article>
+</body>
+</html>
